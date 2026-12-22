@@ -1,6 +1,6 @@
 <div align="center">
 
-# Billy Tandi
+# Billy Tandias
 
 **`@billytandi`** · Mobile App Development & Android Systems Modding
 
